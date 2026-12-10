@@ -12,4 +12,4 @@ db.db
 db.db-wal
 db.db-shm
 config.json
-media/
+media/migrations/
