@@ -62,7 +62,7 @@ def main() -> None:
             run_server()
         case "runclient":
             import tkinter as tk
-            from client.client_gui import ChatClientApp  # проверьте ваш путь к client_gui
+            from client.client_gui import ChatClientApp  
 
             root = tk.Tk()
             ChatClientApp(root)
