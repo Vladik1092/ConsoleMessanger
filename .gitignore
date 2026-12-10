@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+build/
+dist/
+*.spec
+
+db.db
+db.db-wal
+db.db-shm
+config.json
+media/

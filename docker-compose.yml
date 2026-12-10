@@ -1,0 +1,9 @@
+services:
+  chat-server:
+    build: .
+    container_name: console-messanger-server
+    ports:
+      - "5555:5555"
+    volumes:
+      - ./media:/app/media
+    restart: unless-stopped
